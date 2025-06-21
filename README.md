@@ -1,6 +1,6 @@
 # Birds Eye View Calibration Toolkit
 
-The Inverse Perspective Mapping (IPM), is the process of converting a perspective image to a perpendicular top-to-bottom view image, also known as Bird's Eye View Mapping (BEW).
+The Inverse Perspective Mapping (IPM), is the process of converting a perspective image to a perpendicular top-to-bottom view image, also known as Bird's Eye View Mapping (BEV).
 This process involves some initial calibration steps. The toolkit in this repository provides a calibration technique using Python and OpenCV which is applicable to both manual and satellite-image-based calibration methods.
 
 **The tutorial for using the toolkit is outlined in the file Guide.pdf.**
